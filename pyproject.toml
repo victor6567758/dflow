@@ -1,0 +1,3 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]      # not sample_repo/: its tests belong to the demo project, not to dflow
+pythonpath = ["."]         # so `pytest` finds the dflow package without installing it
